@@ -82,6 +82,10 @@ body{
     transition: filter .15s ease, transform .12s ease;
 }
 
+#by-me{
+  font-size: 12px;
+}
+
 .fade {
   opacity: 0;
 }
